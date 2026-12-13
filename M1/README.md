@@ -1,0 +1,1 @@
+Course material from module 1 of the CAS ADS, including selected Jupyter notebooks from https://github.com/sigvehaug/CAS-Applied-Data-Science/tree/master/Module-1.
