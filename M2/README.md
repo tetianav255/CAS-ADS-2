@@ -1,0 +1,1 @@
+Course material from module 2 of the CAS ADS, including selected Jupyter notebooks from https://github.com/AnjaMuehlemann/CAS-Applied-Data-Science/tree/master/Module-2 and some of the scripts used in the module 1&2 project. Language models have been used for code generation.
