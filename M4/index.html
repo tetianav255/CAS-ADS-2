@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exploring Survey Patterns</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 25px;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f5f7f9;
+        }
+
+        main {
+            background: white;
+            padding: 45px;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+        }
+
+        h1 {
+            color: #287b83;
+            margin-bottom: 25px;
+            font-size: 2.2em;
+        }
+
+        h2 {
+            color: #287b83;
+            margin-top: 40px;
+            border-bottom: 1px solid #e5e5e5;
+            padding-bottom: 8px;
+        }
+
+        .intro {
+            font-size: 1.05em;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        a {
+            color: #287b83;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .objectives {
+            padding-left: 25px;
+        }
+
+        /* Image gallery */
+
+        .gallery {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 25px;
+        }
+
+        .gallery-item {
+            background: #fafafa;
+            border: 1px solid #e8e8e8;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Notebook link */
+
+        .notebook-link {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 11px 20px;
+            background: #287b83;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .notebook-link:hover {
+            background: #205f65;
+            text-decoration: none;
+        }
+
+        footer {
+            margin-top: 35px;
+            color: #888;
+            font-size: 0.9em;
+            text-align: center;
+        }
+
+        /* Mobile layout */
+
+        @media (max-width: 650px) {
+            body {
+                padding: 15px;
+            }
+
+            main {
+                padding: 25px 20px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+<main>
+
+    <h1>Exploring Survey Patterns</h1>
+
+
+    <p class="intro">
+        The project aims to explore patterns in survey responses.
+        Imagine collecting feedback on a Data Science event through
+        a questionnaire consisting of 15 questions, each rated on
+        a scale from 1 to 5.
+    </p>
+
+    <p>
+        You might be interested in investigating how responses vary across different
+        questions and groups of respondents, for instance, across
+        gender groups or language groups, such as L1 and L2 speakers
+        of Dutch, or any other groups.
+    </p>
+
+
+    <h2>Objectives</h2>
+
+    <ul class="objectives">
+
+        <li>
+            Explore survey data using generated random data as an example.
+        </li>
+
+        <li>
+            Identify general tendencies in mean scores.
+        </li>
+
+        <li>
+            Compare response distributions across different groups
+            of respondents.
+        </li>
+
+        <li>
+            Investigate correlations between survey questions.
+        </li>
+
+        <li>
+            Examine variability across all questions using
+            dimensionality reduction techniques.
+        </li>
+
+    </ul>
+
+
+    <h2>Examples</h2>
+
+    <p>
+        Explore distributions across different groups in a 3D space
+        or experiment with dimensionality reduction techniques.
+    </p>
+
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+
+            <img src="images/3D_Distribution_Plot.png"
+                 alt="Score distribution across different groups">
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img src="images/Dim_Reduction_Plot.png"
+                 alt="Dimensionality reduction visualisation">
+
+        </div>
+
+    </div>
+
+
+    <h2>Continue</h2>
+
+    <p>
+        Depending on the research objectives and the patterns identified,
+        additional statistical methods and analytical techniques may be
+        applied. The project offers a starting point for exploring
+        survey data.
+    </p>
+
+
+    <h2>Notebook</h2>
+
+    <p>
+        A sample analysis using generated random data is available
+        in the following Jupyter Notebook.
+    </p>
+
+
+    <a class="notebook-link"
+       href="https://github.com/tetianav255/CAS-ADS-2/blob/main/M4/M4-Project.ipynb"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        View the Notebook
+
+    </a>
+
+</main>
+
+
+<footer>
+    Exploring Survey Patterns
+</footer>
+
+
+</body>
+</html>
